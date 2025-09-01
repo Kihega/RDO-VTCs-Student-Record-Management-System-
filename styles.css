@@ -1,0 +1,98 @@
+/* Import a clean font similar to what RDO uses */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f4f7f6;
+  color: #333;
+  margin: 0;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.rdo-form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-top: 6px solid #0a4d3c;
+}
+
+.rdo-form h1,
+.rdo-form h2 {
+  color: #0a4d3c;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  text-align: center; /* ✅ Centered titles */
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.field input,
+.field select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #0a4d3c;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(10, 77, 60, 0.2);
+}
+
+button[type="submit"] {
+  background-color: #0a4d3c;
+  color: white;
+  border: none;
+  padding: 0.75rem 2.5rem;       /* ✅ Wider left/right padding */
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+  display: block;
+  margin: 1.5rem auto;            /* ✅ Centered */
+  min-width: 220px;              /* ✅ Fixed wider base width */
+}
+
+button[type="submit"]:hover {
+  background-color: #bc7d09ff;
+}
+
+.center-link {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.center-link a {
+  color: #0a4d3c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.center-link a:hover {
+  text-decoration: underline;
+}

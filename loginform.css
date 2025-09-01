@@ -1,0 +1,80 @@
+/* Importing Roboto font for clean, formal design */
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-weight: bolder;
+}
+button { padding: 10px 24px; background-color: #50fa7b; border: none; border-radius: 8px; color: #0b0c10; font-weight: bold; font-size: 15px; cursor: pointer; transition: background-color 0.3s ease; }
+
+button:hover { background-color: #00f6ff; color: #0b0c10; }
+
+form {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(167, 57, 57, 0.15);
+    width: 100%;
+    max-width: 400px;
+}
+
+fieldset {
+    border: none;
+    text-align: center;
+}
+
+legend {
+    font-size: 1.8em;
+    color: #003366;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #333333;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9fb;
+    font-size: 1em;
+    transition: border 0.3s ease;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+button {
+    background-color: #2cf769ff;
+    color: white;
+    padding: 12px;
+    margin-top: 20px;
+    width: 50%;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
